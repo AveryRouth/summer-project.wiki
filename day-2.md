@@ -1,0 +1,1 @@
+i have been working for a few hours now and have player movement, camera controls, and player focusing working
